@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!-- add viewport meta tag here -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body {
+    /* set body to text-align center */
+    text-align: center;
+  }
+  
+  img {
+    /* add border-box, max-width, height, and right padding */
+    box-sizing: border-box;
+    max-width: 100%;
+    height: auto;
+    padding-right: 8px;
+  }
+  
+  .content {
+    padding: 20px;
+    /* add border-box and width */
+    box-sizing: border-box;
+    width: 100%;
+  }
+  
+  /* add media queries here, for tablet and mobile media. reduce .content padding for screens below 769px and below 413px, respectively. */
+  @media screen and (max-width: 413px) {
+    .content {
+      padding: 5px;
+    }
+  }
+  
+  @media screen and (min-width: 414px) and (max-width: 769px) {
+    .content {
+      padding: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="content">
+  <h1>Responsive Page</h1>
+  <p>This page uses the viewport meta tag and relative widths to look good on all devices.</p>
+  <img src="https://www.w3schools.com/css/img_5terre.jpg" alt="Cinque Terre" />
+</div>
+
+<!-- add <aside>, and within aside tags, have
+  <h1>JavaScript Dates</h1>
+  <h1>Using new Date()</h1>
+  <h2>Date object with the current date and time:</h2>,
+  and <p id="demo"></p> -->
+<aside>
+  <h1>JavaScript Dates</h1>
+  <h1>Using new Date()</h1>
+  <h2>Date object with the current date and time:</h2>
+  <p id="demo"></p>
+</aside>
+
+<script>
+  /* next, add the needed JavaScript. add the needed, proper code to get the current date using the new Date() command, add the next code line, and use the correct document.getElementById command. */
+  document.getElementById("demo").innerHTML = new Date();
+</script>
+
+</body>
+</html>
