@@ -1,9 +1,9 @@
 /* styles used by home.html */
 
-section {
+section#main {
   flex: 3 1 360px;
 }
 
-aside {
+aside#news {
   flex: 1 1 120px;
 }
