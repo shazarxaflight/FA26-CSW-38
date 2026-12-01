@@ -20,7 +20,7 @@ header {
 }
 
 header h1 {
-  font-size: 300%;
+  font-size: 3em;
 }
 
 footer {
@@ -31,5 +31,10 @@ footer {
 
 section {
   margin: 20px;
-  background-color: white;
+  background-color: lavender;
+}
+
+aside {
+  margin: 20px;
+  background-color: lavender;
 }
