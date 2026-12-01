@@ -2,8 +2,6 @@
 
 html {
   background-color: #1f1834;
-  font-family: sans-serif;
-  line-height: 1.2em;
 }
 
 body {
@@ -14,13 +12,9 @@ body {
   background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
 }
 
-header, footer {
-  width: 100%;
-  text-align: center;
-}
-
 footer {
   margin-top: auto;
+  margin-bottom: 10px;
 }
 
 section {
