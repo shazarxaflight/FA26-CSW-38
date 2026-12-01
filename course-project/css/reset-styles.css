@@ -22,6 +22,16 @@ li, main, nav, nav a, ol, p, section, span, ul {
 
 /* set the default page element styles */
 
+html {
+   font-family: sans-serif;
+   line-height: 1.2em;
+}
+
+header, footer {
+  width: 100%;
+  text-align: center;
+}
+
 ul, ol {
    list-style: none;
 }
