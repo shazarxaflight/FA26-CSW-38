@@ -25,11 +25,11 @@ li, main, nav, nav a, ol, p, section, span, ul {
 html {
    font-family: sans-serif;
    line-height: 1.2em;
+   text-align: center;
 }
 
 header, footer {
   width: 100%;
-  text-align: center;
 }
 
 ul, ol {
