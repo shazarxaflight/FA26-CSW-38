@@ -1,0 +1,10 @@
+/* styles used by all webpages */
+
+body {
+  background-color: #1f1834;
+  font-family: sans-serif;
+}
+
+footer {
+  text-align: center;
+}
