@@ -47,10 +47,10 @@ section#content {
   flex-flow: row wrap;
   justify-content: center;
   margin: 20px;
-  background-color: lavender;
+  padding: 10px;
 }
 
 section#main, aside {
   margin: 5px;
-  background-color: white;
+  background-color: lavender;
 }
