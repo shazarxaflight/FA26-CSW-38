@@ -1,0 +1,5 @@
+/* styles used by home.html */
+
+aside {
+  float: right;
+}
