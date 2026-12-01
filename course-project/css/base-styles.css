@@ -23,6 +23,20 @@ header h1 {
   font-size: 3em;
 }
 
+body > header > nav > ul {
+	display: table-row;
+}
+
+body > header > nav > ul > li {
+	display: table-cell;
+	text-align: center;
+}
+
+body > header > nav > ul > li > a {
+	display: block;
+	width: 100%;
+}
+
 footer {
   margin-top: auto;
   margin-bottom: 10px;
