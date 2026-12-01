@@ -6,4 +6,5 @@ section {
 
 aside {
   flex: 1 1 120px;
+  background-color: lavender;
 }
