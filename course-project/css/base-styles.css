@@ -1,4 +1,4 @@
-/* styles used by all webpages */
+/* styles used by all web pages */
 
 html {
   background-color: #1f1834;
@@ -7,15 +7,19 @@ html {
 body {
   display: flex;
   flex-direction: column;
+  flex-flow: row-wrap;
   justify-content: center;
   width: 100%;
   min-height: 100vh;
   background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
 }
 
-header h1 {
-  margin-top: 20px;
+header {
+  margin-top: 40px;
   margin-bottom: 20px;
+}
+
+header h1 {
   font-size: 300%;
 }
 
@@ -26,7 +30,12 @@ footer {
 }
 
 section {
+  flex: 3 1 360px;
   width: 80%;
   margin: 20px;
   background-color: white;
+}
+
+aside {
+  flex: 1 1 120px;
 }
