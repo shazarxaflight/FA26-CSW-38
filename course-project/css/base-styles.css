@@ -7,6 +7,8 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
   width: 100%;
   min-height: 100vh;
   background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.7));
@@ -15,6 +17,10 @@ body {
 header, footer {
   width: 100%;
   text-align: center;
+}
+
+footer {
+  margin-top: auto;
 }
 
 section {
