@@ -1,0 +1,5 @@
+/* styles used by all pages when printed */
+
+nav, footer, aside {
+   display: none;
+}
