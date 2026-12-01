@@ -1,5 +1,14 @@
 /* styles used by all pages when printed */
 
-nav, footer, aside {
+@page {
+   size: 8.5in 11in;
+   margin: 1in;
+}
+
+nav, aside {
    display: none;
+}
+
+a {
+   text-decoration: none;
 }
