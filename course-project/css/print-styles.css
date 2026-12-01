@@ -5,6 +5,18 @@
    margin: 1in;
 }
 
+header {
+   margin-bottom: 0.5in;
+}
+
+footer {
+   margin-top: 0.5in;
+}
+
+section {
+   width: 100%;
+}
+
 nav, aside {
    display: none;
 }
