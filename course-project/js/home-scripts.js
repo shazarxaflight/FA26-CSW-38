@@ -8,14 +8,8 @@ let currentIndex = 0;
 const character = document.getElementById("character");
 const characterTitle = document.getElementById("characterTitle");
 const prevButton = document.getElementById("prevButton");
+const randomButton = document.getElementById("randomButton");
 const nextButton = document.getElementById("nextButton");
-
-function updateCharacter() {
-  character.src = "../images/image" + currentIndex + ".png";
-  characterTitle.textContent = items[currentIndex - 1];
-  prevButton.disabled = currentIndex === 0;
-  nextButton.disabled = currentIndex === items.length;
-}
 
 prevButton.addEventListener("click", () => {
   if (currentIndex - 1 > 0) {
@@ -24,9 +18,25 @@ prevButton.addEventListener("click", () => {
   }
 });
 
+randomButton.addEventListener("click", () => {
+  currentIndex == randNumber(0, items.length);
+  updateCharacter();
+});
+
 nextButton.addEventListener("click", () => {
   if (currentIndex < items.length) {
     currentIndex++;
     updateCharacter();
   }
 });
+
+function updateCharacter() {
+  character.src = "../images/image" + currentIndex + ".png";
+  characterTitle.textContent = items[currentIndex - 1];
+  prevButton.disabled = currentIndex === 0;
+  nextButton.disabled = currentIndex === items.length;
+}
+
+function randNumber(min, max) {
+   return Math.floor(min + (max-min+1)*Math.random());
+}
