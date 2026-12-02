@@ -21,6 +21,16 @@ body > header > h1 > a {
   color: #00FF00;
 }
 
+nav a {
+  text-decoration: none;
+}
+
+nav#pageNav {
+  -webkit-flex: 1 1 770px;
+  flex: 1 1 770px;
+  margin-top: 20px;
+}
+
 body > header > nav > ul {
   display: table-row;
 }
@@ -28,6 +38,9 @@ body > header > nav > ul {
 body > header > nav > ul > li {
   display: table-cell;
   text-align: center;
+  font-size: 1.2em;
+  line-height: 1.2em;
+  padding: 0px 10px;
 }
 
 body > header > nav > ul > li > a {
