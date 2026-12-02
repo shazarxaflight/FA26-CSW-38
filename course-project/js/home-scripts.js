@@ -12,7 +12,7 @@ const nextButton = document.getElementById("nextButton");
 
 function updateCharacter() {
   character.src = "../images/image" + currentIndex + ".png";
-  characterTitle.textContent = items[currentIndex];
+  characterTitle.textContent = items[currentIndex - 1];
   prevButton.disabled = currentIndex === 0;
   nextButton.disabled = currentIndex === items.length;
 }
