@@ -3,7 +3,7 @@
 /* scripts used by home.html */
 
 const items = ["Wild", "Parsnip", "River", "Chaos", "Sagebrush", "Eclipse", "Silence", "Rain"];
-let currentIndex = 1;
+let currentIndex = 0;
 
 const character = document.getElementById("character");
 const characterTitle = document.getElementById("characterTitle");
@@ -11,14 +11,14 @@ const prevButton = document.getElementById("prevButton");
 const nextButton = document.getElementById("nextButton");
 
 function updateCharacter() {
-  character.src = "../images/image" + currentIndex - 1 + ".png";
+  character.src = "../images/image" + currentIndex + ".png";
   characterTitle.textContent = items[currentIndex];
-  prevButton.disabled = currentIndex === 1;
+  prevButton.disabled = currentIndex === 0;
   nextButton.disabled = currentIndex === items.length;
 }
 
 prevButton.addEventListener("click", () => {
-  if (currentIndex > 1) {
+  if (currentIndex > 0 {
     currentIndex--;
     updateCharacter();
   }
