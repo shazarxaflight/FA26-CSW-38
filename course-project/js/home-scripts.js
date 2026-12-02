@@ -18,7 +18,7 @@ function updateCharacter() {
 }
 
 prevButton.addEventListener("click", () => {
-  if (currentIndex > 0) {
+  if (currentIndex - 1 > 0) {
     currentIndex--;
     updateCharacter();
   }
