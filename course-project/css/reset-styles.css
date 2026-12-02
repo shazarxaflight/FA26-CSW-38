@@ -35,6 +35,6 @@ ul, ol {
    list-style: none;
 }
 
-nav a {
+h1 a, nav a {
    text-decoration: none;
 }
