@@ -55,9 +55,8 @@ nav#pageNav > ul {
 }
 
 nav#pageNav > ul > li {
-   font-size: 1.5em;
-   line-height: 1.5em;
-   height: 1.5em;
+   font-size: 1.2em;
+   line-height: 1.2em;
    padding: 0px 10px;
 }
 
@@ -72,6 +71,6 @@ footer {
 
 h2 {
   margin-bottom: 15px;
-  font-size: 1.2em;
-  line-height: 1.2em;
+  font-size: 1.5em;
+  line-height: 1.5em;
 }
