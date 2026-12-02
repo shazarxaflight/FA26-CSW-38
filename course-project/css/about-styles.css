@@ -3,3 +3,10 @@
 section#main {
   flex: 1 1 770px;
 }
+
+section#main img {
+  max-width: 20%;
+  margin-bottom: 15px;
+  margin-left: 15px;
+  float: right;
+}
