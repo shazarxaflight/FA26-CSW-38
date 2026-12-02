@@ -8,6 +8,10 @@ section#main img {
   max-width: 90%;
 }
 
+nav#imageNav {
+  margin-top: 15px;
+}
+
 aside#news {
   flex: 1 1 140px;
 }
