@@ -48,5 +48,8 @@ section#content {
 
 section#main, aside {
   margin: 5px;
+  padding: 25px;
+  border: 4px double green;
+  border-radius: 20px;
   background-color: lavender;
 }
