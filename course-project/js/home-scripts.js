@@ -19,7 +19,7 @@ prevButton.addEventListener("click", () => {
 });
 
 randomButton.addEventListener("click", () => {
-  currentIndex = randNumber(0, items.length);
+  currentIndex = randNumber(1, items.length);
   updateCharacter();
 });
 
