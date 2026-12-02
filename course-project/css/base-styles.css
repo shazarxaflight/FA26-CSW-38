@@ -32,11 +32,15 @@ nav#pageNav {
 }
 
 body > header > nav > ul {
-  display: table-row;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-flow: row nowrap;
+  flex-flow: row nowrap;
+  -webkit-justify-content: center;
+  justify-content: center;
 }
 
 body > header > nav > ul > li {
-  display: table-cell;
   text-align: center;
   font-size: 1.2em;
   line-height: 1.2em;
