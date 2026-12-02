@@ -15,6 +15,9 @@ body {
 
 header {
   margin-top: 40px;
+}
+
+body > header > h1 > a {
   color: #00FF00;
 }
 
