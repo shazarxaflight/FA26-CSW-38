@@ -32,12 +32,12 @@ body > header > nav > ul > li > a {
   width: 100%;
 }
 
-nav#pageNav a:link, nav#pageNav a:visited {
+body > header > nav#pageNav > ul > li > a:link, body > header > nav#pageNav > ul > li > a:visited {
   color: green;
   transition: all 0.3s ease-in-out;
 }
 
-nav#pageNav a:hover, nav#pageNav a:active {
+body > header > nav#pageNav > ul > li > a:hover, body > header > nav#pageNav > ul > li > a:active {
   color: lightgreen;
 }
 
