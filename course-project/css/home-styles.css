@@ -7,3 +7,8 @@ section#main {
 aside#news {
   flex: 1 1 120px;
 }
+
+aside#news article {
+  margin-bottom: 10px;
+  font-size: 0.9em;
+}
