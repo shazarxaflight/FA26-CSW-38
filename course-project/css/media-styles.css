@@ -1,0 +1,5 @@
+/* styles used by media.html */
+
+section#main {
+  flex: 1 1 770px;
+}
