@@ -70,3 +70,7 @@ nav#pageNav > ul > li > a {
 footer {
    font-size: 0.65em;
 }
+
+h2 {
+  margin-bottom: 5px;
+}
