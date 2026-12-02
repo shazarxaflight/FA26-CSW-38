@@ -4,6 +4,10 @@ section#main {
   flex: 3 1 360px;
 }
 
+section#main img {
+  max-width: 80%;
+}
+
 aside#news {
   flex: 1 1 120px;
 }
