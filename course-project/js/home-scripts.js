@@ -24,7 +24,7 @@ prevButton.addEventListener("click", () => {
   }
 });
 
-nextBtn.addEventListener("click", () => {
+nextButton.addEventListener("click", () => {
   if (currentIndex < items.length) {
     currentIndex++;
     updateCharacter();
