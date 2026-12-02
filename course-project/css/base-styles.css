@@ -15,6 +15,7 @@ body {
 
 header {
   margin-top: 40px;
+  color: #00FF00;
 }
 
 body > header > nav > ul {
@@ -24,6 +25,7 @@ body > header > nav > ul {
 body > header > nav > ul > li {
   display: table-cell;
   text-align: center;
+  color: green;
 }
 
 body > header > nav > ul > li > a {
@@ -48,7 +50,12 @@ section#content {
 section#main, aside {
   margin: 5px;
   padding: 25px;
-  border: 4px double green;
+  border: 3px solid green;
   border-radius: 20px;
   background-color: lavender;
+}
+
+h2 {
+  margin-bottom: 5px;
+  color: purple;
 }
