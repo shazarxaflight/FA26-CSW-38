@@ -11,7 +11,7 @@ const prevButton = document.getElementById("prevButton");
 const nextButton = document.getElementById("nextButton");
 
 function updateCharacter() {
-  character.src = "../images/image" + currentIndex + ".png";
+  character.src = "../images/image" + currentIndex - 1 + ".png";
   characterTitle.textContent = items[currentIndex];
   prevButton.disabled = currentIndex === 1;
   nextButton.disabled = currentIndex === items.length;
