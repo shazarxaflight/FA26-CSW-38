@@ -35,34 +35,8 @@ ul, ol {
    list-style: none;
 }
 
-h1 a, nav a {
+a {
    text-decoration: none;
-}
-
-nav#pageNav {
-   -webkit-flex: 1 1 770px;
-   flex: 1 1 770px;
-   margin-top: 20px;
-}
-
-nav#pageNav > ul {
-   display: -webkit-flex;
-   display: flex;
-   -webkit-flex-flow: row nowrap;
-   flex-flow: row nowrap;
-   -webkit-justify-content: center;
-   justify-content: center;
-}
-
-nav#pageNav > ul > li {
-   font-size: 1.2em;
-   line-height: 1.2em;
-   padding: 0px 10px;
-}
-
-nav#pageNav > ul > li > a {
-   display: block;
-   width: 100%;
 }
 
 footer {
@@ -76,5 +50,5 @@ h2 {
 }
 
 p {
-  margin-bottom: 5px;
+  margin-bottom: 10px;
 }
