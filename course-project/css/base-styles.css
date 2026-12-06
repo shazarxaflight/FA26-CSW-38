@@ -17,7 +17,7 @@ header {
   margin-top: 40px;
 }
 
-body > header > h1 > a {
+body > header > h1, body > header > h1 > a {
   color: #00FF00;
 }
 
