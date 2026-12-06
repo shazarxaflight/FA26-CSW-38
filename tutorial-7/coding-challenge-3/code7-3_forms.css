@@ -59,7 +59,7 @@ select[name='cardmonth'] {
 }
 
 label[for='csc'] {
-   display: inline-blcok;
+   display: inline-block;
    margin-top: 15px;
 }
 
