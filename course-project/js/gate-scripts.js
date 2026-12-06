@@ -8,9 +8,9 @@ let eyeIcon = document.getElementById("eyeIcon");
 eyeIcon.onclick = function() {
   if (password.type == "password") {
     password.type = "text";
-    password.style.background = "url(../images/eye_hide.png) right / contain no-repeat";
+    eyeIcon.src = "../images/eye_hide.png";
   } else {
     password.type = "password"
-    password.style.background = "url(../images/eye_show.png) right / contain no-repeat";
+    eyeIcon.src = "../images/eye_show.png";
   }
 }
