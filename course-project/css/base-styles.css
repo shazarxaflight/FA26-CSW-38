@@ -75,7 +75,7 @@ section#content {
   padding: 10px;
 }
 
-section#main, aside {
+section#main, section.box, aside {
   margin: 5px;
   padding: 25px;
   border: 3px solid green;
