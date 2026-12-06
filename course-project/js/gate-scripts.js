@@ -3,8 +3,9 @@
 /* scripts used by gate.html */
 
 let password = document.getElementById("password");
+let eyeIcon = document.getElementById("eyeIcon");
 
-password.onclick = function() {
+eyeIcon.onclick = function() {
   if (password.type == "password") {
     password.type = "text";
     password.style.background = "url(../images/eye_hide.png) right / contain no-repeat";
