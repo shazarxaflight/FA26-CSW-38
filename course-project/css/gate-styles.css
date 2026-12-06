@@ -3,3 +3,21 @@
 section#main {
   flex: 1 1 300px;
 }
+
+.inputBox {
+  position: relative;
+}
+
+input {
+  width: 250px;
+  height: 40px;
+  padding: 10px;
+  font-size: 20px;
+}
+
+img#eyeIcon {
+  width: 35px;
+  position: absolute;
+  top: 24%;
+  left: 84%;
+}
