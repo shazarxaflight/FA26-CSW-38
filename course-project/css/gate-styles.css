@@ -4,13 +4,10 @@ section#main {
   flex: 1 1 300px;
 }
 
-.inputBox {
-  background-image: url(eye_show.png) right / contain no-repeat;
-}
-
 input {
   width: 60%;
   height: 20px;
   padding: 10px;
   font-size: 20px;
+  background: url(../images/eye_show.png) right / contain no-repeat;
 }
