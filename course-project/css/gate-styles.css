@@ -4,10 +4,17 @@ section#main {
   flex: 1 1 300px;
 }
 
-input {
+input#password {
   width: 60%;
   height: 20px;
   padding: 10px;
   font-size: 20px;
   background: url(../images/eye_show.png) right / contain no-repeat;
+}
+
+img#eyeIcon {
+  width: 35px;
+  position: absolute;
+  top: 21%;
+  left: 84%;
 }
