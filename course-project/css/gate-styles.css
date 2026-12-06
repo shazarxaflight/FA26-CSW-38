@@ -5,12 +5,11 @@ section#main {
 }
 
 .inputBox {
-  position: relative;
-  background: url(eye_show.png) right / contain no-repeat;
+  background-image: url(eye_show.png) right / contain no-repeat;
 }
 
 input {
-  width: 250px;
+  width: 60%;
   height: 20px;
   padding: 10px;
   font-size: 20px;
