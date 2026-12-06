@@ -14,3 +14,12 @@ eyeIcon.onclick = function() {
     eyeIcon.src = "../images/eye_show.png";
   }
 }
+
+window.onload = function() {
+   document.forms[0].onsubmit = function() {
+      if (this.checkValidity()) {
+         alert("placeholder text");
+         return false;
+      }
+   }
+}
