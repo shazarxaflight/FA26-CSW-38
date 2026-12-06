@@ -1,6 +1,6 @@
 "use strict";
 
-/* scripts used by home.html */
+/* scripts used by gate.html */
 
 let password = document.getElementById("password");
 
