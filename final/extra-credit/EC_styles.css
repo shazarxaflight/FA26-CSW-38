@@ -30,3 +30,10 @@
   margin-left: auto;
   text-align: center;
 }
+
+.s2-page header div#clock {
+  margin: 10px;
+  text-align: right;
+  background: #000;
+  border-radius: 10px;
+}
