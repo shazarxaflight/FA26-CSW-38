@@ -1,0 +1,5 @@
+/* styles used by showcase.html */
+
+section.box {
+  flex: 1 1 200px;
+}
