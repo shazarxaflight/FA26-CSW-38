@@ -32,8 +32,9 @@
 }
 
 .s2-page header div#clock {
-  margin: 10px;
-  text-align: right;
+  width: fit-content;
+  margin-top: 16px;
+  padding: 10px;
   background: #000;
-  border-radius: 10px;
+  border-radius: 5px;
 }
