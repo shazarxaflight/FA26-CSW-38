@@ -9,6 +9,7 @@ function showClock() {
   document.getElementById("clock").innerHTML = localTime;
 }
 
+/*
 document.addEventListener('DOMContentLoaded', () => {
   const canvas = document.getElementById("ball");
   const ctx = canvas.getContext("2d");
@@ -53,3 +54,4 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     requestAnimationFrame(animationLoop);
   }
+*/
