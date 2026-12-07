@@ -16,7 +16,7 @@ img#transitions:hover {
 img#keyframes {
   width: 20%;
   position: relative;
-  animation: move;
+  animation: move 4s forwards;
 }
 
 @keyframes move {
