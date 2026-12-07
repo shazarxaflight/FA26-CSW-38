@@ -18,8 +18,8 @@ eyeIcon.onclick = function() {
 window.onload = function() {
    document.forms[0].onsubmit = function() {
       if (this.checkValidity()) {
-         alert("placeholder text");
-         return false;
+        window.location.assign("https://shazarxaflight.github.io/FA26-CSW-38/course-project/pages/showcase.html");
+        return false;
       }
    }
 }
