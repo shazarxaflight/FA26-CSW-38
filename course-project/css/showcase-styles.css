@@ -3,3 +3,16 @@
 section.box {
   flex: 1 1 200px;
 }
+
+img {
+  width: 50%;
+}
+
+img#transitions {
+  width: 50%;
+  transition: all 0.5s ease-in-out;
+}
+
+img#transitions:hover {
+  width: 80%;
+}
