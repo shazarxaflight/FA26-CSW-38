@@ -17,8 +17,8 @@ img#keyframes {
   width: 20%;
   margin: 55px;
   position: relative;
-  animation: move 4s infinite;
-  animation: turn 4s infinite both;
+  animation: move 4s infinite,
+             turn 4s infinite both;
 }
 
 @keyframes move {
@@ -33,8 +33,8 @@ img#keyframes {
   0% {transform: rotate(180deg);}
   25% {transform: rotate(90deg);}
   50% {transform: rotate(0deg);}
-  75% {transform: rotate(270deg);}
-  100% {transform: rotate(180deg);}
+  75% {transform: rotate(-90deg);}
+  100% {transform: rotate(-180deg);}
 }
 
 img#javascript {
