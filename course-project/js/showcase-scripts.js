@@ -11,5 +11,5 @@ document.addEventListener("mousemove", (event) => {
   const deltaY = event.clientY - centerY;
   const radians = Math.atan2(deltaY, deltaX);
   const degrees = radians * (180 / Math.PI);
-  turtle.style.transform = "rotate(" + angle + "deg)";
+  turtle.style.transform = "rotate(" + degrees + "deg)";
 });
