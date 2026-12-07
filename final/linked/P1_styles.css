@@ -1,3 +1,7 @@
+html {
+  background-image: url("Bckgrnd.jpg");
+}
+
 .s2-page {
   min-height: 100vh;
   margin: 0;
