@@ -26,3 +26,7 @@ img#keyframes {
   75% {top: -50px; left: 50px;}
   100% {top: -50px; left: -50px;}
 }
+
+img#javascript {
+  width: 50%;
+}
