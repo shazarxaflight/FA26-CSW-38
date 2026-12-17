@@ -24,9 +24,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
   resizeCanvas();
   window.addEventListener('resize', resizeCanvas);
-
-  let currentAnimationId = null;
-  initAnimation();
   
   let ball = {
     x: canvas.width / 2,
@@ -35,6 +32,9 @@ document.addEventListener('DOMContentLoaded', () => {
     dx: 3,
     dy: 2
   };
+
+  let currentAnimationId = null;
+  initAnimation();
   
   function initAnimation() {
     ball.x = canvas.width / 2;
