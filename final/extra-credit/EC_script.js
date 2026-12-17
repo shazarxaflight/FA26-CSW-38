@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let currentAnimationId = null;
   initAnimation();
-}
+});
 
 let ball = {
   x: canvas.width / 2,
