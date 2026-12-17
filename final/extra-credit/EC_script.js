@@ -37,7 +37,7 @@ let ball = {
   dy: 2
 };
 
-function initAnimation {
+function initAnimation() {
   ball.x = canvas.width / 2;
   ball.y = canvas.height / 2;
   animationLoop();
