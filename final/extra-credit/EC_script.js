@@ -11,19 +11,23 @@ function showClock() {
 }
 
 /* ball */
-const canvas = document.getElementById("ball");
-const ctx = canvas.getContext("2d");
-
-function resizeCanvas() {
-  const { clientWidth, clientHeight } = canvas;
-  if (canvas.width !== clientWidth || canvas.height !== clientHeight) {
-    canvas.width = clientWidth;
-    canvas.height = clientHeight;
+document.addEventListener('DOMContentLoaded', () => {
+  const canvas = document.getElementById("ball");
+  const ctx = canvas.getContext("2d");
+  
+  function resizeCanvas() {
+    const { clientWidth, clientHeight } = canvas;
+    if (canvas.width !== clientWidth || canvas.height !== clientHeight) {
+      canvas.width = clientWidth;
+      canvas.height = clientHeight;
+    }
   }
-}
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
 
-resizeCanvas();
-window.addEventListener('resize', resizeCanvas);
+  let currentAnimationId = null;
+  initAnimation();
+}
 
 let ball = {
   x: canvas.width / 2,
@@ -33,9 +37,11 @@ let ball = {
   dy: 2
 };
 
-ball.x = canvas.width / 2;
-ball.y = canvas.height / 2;
-animationLoop();
+function initAnimation {
+  ball.x = canvas.width / 2;
+  ball.y = canvas.height / 2;
+  animationLoop();
+}
 
 function animationLoop() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -52,5 +58,5 @@ function animationLoop() {
   if (ball.y + ball.radius > canvas.height || ball.y - ball.radius < 0) {
     ball.dy *= -1;
   }
-  requestAnimationFrame(animationLoop);
+  currentAnimationId = requestAnimationFrame(animationLoop);
 }
