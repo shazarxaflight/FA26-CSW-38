@@ -28,7 +28,7 @@ window.addEventListener('resize', resizeCanvas);
 let ball = {
   x: canvas.width / 2,
   y: canvas.height / 2,
-  radius: 5px,
+  radius: 2,
   dx: 3,
   dy: 2
 };
